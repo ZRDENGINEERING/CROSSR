@@ -165,24 +165,6 @@ Each row carries a `flags` field. Common flags:
 
 ---
 
-## Separate review tools (`src/burn/`)
-
-Not wired to `main_crossr.py`; run from a console or script.
-
-- `CulvertCandidates`: road × stream crossings with no inventory structure. Groundwork for an
-  automatic culvert terrain burner.
-- `CrossingCheck`: DEM road profile across each structure. It finds the opening, burned or
-  not, and checks it against placement and against the culvert top-down invert. Writes layer
-  `xing_check`.
-
-```python
-from src.burn import CrossingCheck
-c = CrossingCheck.from_gpkg(gpkg_path, dem_path)
-c.run(); c.write(gpkg_path)
-```
-
----
-
 ## Layout
 
 ```
@@ -201,7 +183,6 @@ src/
   structs.py          RAS structure database
   rasgeom.py          RAS .g## writer
   style.py            QGIS styles in the review gpkg
-  burn/               crossing review tools (not in the pipeline)
 ```
 
 ---

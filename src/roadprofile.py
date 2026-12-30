@@ -1,5 +1,5 @@
 """DEM road profile across a crossing: roadway edges, gap (opening burned into the DEM) and road
-elevation at a station. Shared by structs (culvert inverts) and burn.check (review).
+elevation at a station. Used by structs (culvert inverts) and lidar.
 
 Profile   the connection line extended straight past each end by reach (first entry of
           reaches; the next is tried when a roadway edge isn't found within it), sampled at the
