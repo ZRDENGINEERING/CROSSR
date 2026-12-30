@@ -1,4 +1,4 @@
-# crossr
+# CROSSR
 
 Builds HEC-RAS 7 SA/2D connection structures (bridges and culverts) from the TxDOT bridge
 inventory and writes them straight into a RAS geometry file (`.g##`).
